@@ -2,7 +2,7 @@ Global Regular Expression Print) designed specifically to work with the file.txt
 
 25 Examples of grep
 
-
+Grep Commands
 Basic Searching & Matching
 
 1. Search for an exact string: ``` grep "user" file.txt ```
